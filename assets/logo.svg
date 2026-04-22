@@ -1,0 +1,18 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="80" y1="64" x2="432" y2="448" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#74F3FF" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#A97AFF" stop-opacity="0.26"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="86" y1="104" x2="426" y2="408" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#74F3FF"/>
+      <stop offset="1" stop-color="#A97AFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="128" fill="#08111B"/>
+  <circle cx="256" cy="256" r="184" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="164" stroke="url(#ring)" stroke-width="26" opacity="0.95"/>
+  <circle cx="256" cy="256" r="108" fill="#0F1724" stroke="white" stroke-opacity="0.08" stroke-width="2"/>
+  <path d="M256 116L275.6 191.6L351.2 172L294 228.8L351.2 285.6L275.6 266L256 341.6L236.4 266L160.8 285.6L218 228.8L160.8 172L236.4 191.6L256 116Z" fill="white" fill-opacity="0.94"/>
+  <text x="256" y="409" fill="white" font-size="48" font-family="Inter, Arial, sans-serif" font-weight="800" text-anchor="middle">RFL</text>
+</svg>

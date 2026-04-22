@@ -1,0 +1,17 @@
+{
+  "name": "Roulette Forensics Lab",
+  "short_name": "RFL",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#08111b",
+  "theme_color": "#08111b",
+  "description": "Premium roulette intelligence workstation by Viorel Brisc / LiMiT.",
+  "icons": [
+    {
+      "src": "./assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

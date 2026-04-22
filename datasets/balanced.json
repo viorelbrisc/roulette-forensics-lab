@@ -1,0 +1,2966 @@
+{
+  "label": "Balanced Reference Benchmark",
+  "description": "Synthetic near-uniform reference fixture for baseline comparison and QA.",
+  "spins": [
+    {
+      "id": 1,
+      "number": 6,
+      "timestamp": "2026-01-15T20:00:00.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "pit-rotation"
+    },
+    {
+      "id": 2,
+      "number": 16,
+      "timestamp": "2026-01-15T20:00:42.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 3,
+      "number": 11,
+      "timestamp": "2026-01-15T20:01:24.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 4,
+      "number": 32,
+      "timestamp": "2026-01-15T20:02:06.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 5,
+      "number": 29,
+      "timestamp": "2026-01-15T20:02:48.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 6,
+      "number": 4,
+      "timestamp": "2026-01-15T20:03:30.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 7,
+      "number": 32,
+      "timestamp": "2026-01-15T20:04:12.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 8,
+      "number": 11,
+      "timestamp": "2026-01-15T20:04:54.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 9,
+      "number": 23,
+      "timestamp": "2026-01-15T20:05:36.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 10,
+      "number": 9,
+      "timestamp": "2026-01-15T20:06:18.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 11,
+      "number": 13,
+      "timestamp": "2026-01-15T20:07:00.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 12,
+      "number": 27,
+      "timestamp": "2026-01-15T20:07:42.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 13,
+      "number": 20,
+      "timestamp": "2026-01-15T20:08:24.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 14,
+      "number": 26,
+      "timestamp": "2026-01-15T20:09:06.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 15,
+      "number": 3,
+      "timestamp": "2026-01-15T20:09:48.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 16,
+      "number": 10,
+      "timestamp": "2026-01-15T20:10:30.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 17,
+      "number": 4,
+      "timestamp": "2026-01-15T20:11:12.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 18,
+      "number": 0,
+      "timestamp": "2026-01-15T20:11:54.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 19,
+      "number": 16,
+      "timestamp": "2026-01-15T20:12:36.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 20,
+      "number": 23,
+      "timestamp": "2026-01-15T20:13:18.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 21,
+      "number": 28,
+      "timestamp": "2026-01-15T20:14:00.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 22,
+      "number": 18,
+      "timestamp": "2026-01-15T20:14:42.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 23,
+      "number": 5,
+      "timestamp": "2026-01-15T20:15:24.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 24,
+      "number": 0,
+      "timestamp": "2026-01-15T20:16:06.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 25,
+      "number": 35,
+      "timestamp": "2026-01-15T20:16:48.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 26,
+      "number": 7,
+      "timestamp": "2026-01-15T20:17:30.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 27,
+      "number": 31,
+      "timestamp": "2026-01-15T20:18:12.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 28,
+      "number": 9,
+      "timestamp": "2026-01-15T20:18:54.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 29,
+      "number": 12,
+      "timestamp": "2026-01-15T20:19:36.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 30,
+      "number": 1,
+      "timestamp": "2026-01-15T20:20:18.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 31,
+      "number": 21,
+      "timestamp": "2026-01-15T20:21:00.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 32,
+      "number": 26,
+      "timestamp": "2026-01-15T20:21:42.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 33,
+      "number": 3,
+      "timestamp": "2026-01-15T20:22:24.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 34,
+      "number": 22,
+      "timestamp": "2026-01-15T20:23:06.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 35,
+      "number": 8,
+      "timestamp": "2026-01-15T20:23:48.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 36,
+      "number": 25,
+      "timestamp": "2026-01-15T20:24:30.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 37,
+      "number": 10,
+      "timestamp": "2026-01-15T20:25:12.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 38,
+      "number": 29,
+      "timestamp": "2026-01-15T20:25:54.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 39,
+      "number": 9,
+      "timestamp": "2026-01-15T20:26:36.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 40,
+      "number": 11,
+      "timestamp": "2026-01-15T20:27:18.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 41,
+      "number": 5,
+      "timestamp": "2026-01-15T20:28:00.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 42,
+      "number": 23,
+      "timestamp": "2026-01-15T20:28:42.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 43,
+      "number": 14,
+      "timestamp": "2026-01-15T20:29:24.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 44,
+      "number": 2,
+      "timestamp": "2026-01-15T20:30:06.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 45,
+      "number": 29,
+      "timestamp": "2026-01-15T20:30:48.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 46,
+      "number": 30,
+      "timestamp": "2026-01-15T20:31:30.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 47,
+      "number": 12,
+      "timestamp": "2026-01-15T20:32:12.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 48,
+      "number": 35,
+      "timestamp": "2026-01-15T20:32:54.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 49,
+      "number": 17,
+      "timestamp": "2026-01-15T20:33:36.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 50,
+      "number": 35,
+      "timestamp": "2026-01-15T20:34:18.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 51,
+      "number": 23,
+      "timestamp": "2026-01-15T20:35:00.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 52,
+      "number": 0,
+      "timestamp": "2026-01-15T20:35:42.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 53,
+      "number": 14,
+      "timestamp": "2026-01-15T20:36:24.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 54,
+      "number": 4,
+      "timestamp": "2026-01-15T20:37:06.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "pit-rotation"
+    },
+    {
+      "id": 55,
+      "number": 16,
+      "timestamp": "2026-01-15T20:37:48.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 56,
+      "number": 23,
+      "timestamp": "2026-01-15T20:38:30.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 57,
+      "number": 7,
+      "timestamp": "2026-01-15T20:39:12.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 58,
+      "number": 4,
+      "timestamp": "2026-01-15T20:39:54.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 59,
+      "number": 23,
+      "timestamp": "2026-01-15T20:40:36.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 60,
+      "number": 9,
+      "timestamp": "2026-01-15T20:41:18.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 61,
+      "number": 32,
+      "timestamp": "2026-01-15T20:42:00.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 62,
+      "number": 13,
+      "timestamp": "2026-01-15T20:42:42.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 63,
+      "number": 23,
+      "timestamp": "2026-01-15T20:43:24.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 64,
+      "number": 27,
+      "timestamp": "2026-01-15T20:44:06.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 65,
+      "number": 13,
+      "timestamp": "2026-01-15T20:44:48.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 66,
+      "number": 3,
+      "timestamp": "2026-01-15T20:45:30.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 67,
+      "number": 22,
+      "timestamp": "2026-01-15T20:46:12.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 68,
+      "number": 8,
+      "timestamp": "2026-01-15T20:46:54.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 69,
+      "number": 17,
+      "timestamp": "2026-01-15T20:47:36.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 70,
+      "number": 14,
+      "timestamp": "2026-01-15T20:48:18.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 71,
+      "number": 19,
+      "timestamp": "2026-01-15T20:49:00.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 72,
+      "number": 22,
+      "timestamp": "2026-01-15T20:49:42.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 73,
+      "number": 31,
+      "timestamp": "2026-01-15T20:50:24.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 74,
+      "number": 26,
+      "timestamp": "2026-01-15T20:51:06.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 75,
+      "number": 12,
+      "timestamp": "2026-01-15T20:51:48.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 76,
+      "number": 20,
+      "timestamp": "2026-01-15T20:52:30.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 77,
+      "number": 31,
+      "timestamp": "2026-01-15T20:53:12.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 78,
+      "number": 29,
+      "timestamp": "2026-01-15T20:53:54.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 79,
+      "number": 10,
+      "timestamp": "2026-01-15T20:54:36.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 80,
+      "number": 1,
+      "timestamp": "2026-01-15T20:55:18.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 81,
+      "number": 22,
+      "timestamp": "2026-01-15T20:56:00.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 82,
+      "number": 16,
+      "timestamp": "2026-01-15T20:56:42.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 83,
+      "number": 6,
+      "timestamp": "2026-01-15T20:57:24.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 84,
+      "number": 22,
+      "timestamp": "2026-01-15T20:58:06.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 85,
+      "number": 5,
+      "timestamp": "2026-01-15T20:58:48.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 86,
+      "number": 18,
+      "timestamp": "2026-01-15T20:59:30.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 87,
+      "number": 28,
+      "timestamp": "2026-01-15T21:00:12.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 88,
+      "number": 35,
+      "timestamp": "2026-01-15T21:00:54.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 89,
+      "number": 21,
+      "timestamp": "2026-01-15T21:01:36.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 90,
+      "number": 28,
+      "timestamp": "2026-01-15T21:02:18.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 91,
+      "number": 8,
+      "timestamp": "2026-01-15T21:03:00.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 92,
+      "number": 8,
+      "timestamp": "2026-01-15T21:03:42.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 93,
+      "number": 6,
+      "timestamp": "2026-01-15T21:04:24.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 94,
+      "number": 8,
+      "timestamp": "2026-01-15T21:05:06.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 95,
+      "number": 20,
+      "timestamp": "2026-01-15T21:05:48.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 96,
+      "number": 32,
+      "timestamp": "2026-01-15T21:06:30.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 97,
+      "number": 31,
+      "timestamp": "2026-01-15T21:07:12.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 98,
+      "number": 32,
+      "timestamp": "2026-01-15T21:07:54.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 99,
+      "number": 10,
+      "timestamp": "2026-01-15T21:08:36.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 100,
+      "number": 2,
+      "timestamp": "2026-01-15T21:09:18.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 101,
+      "number": 11,
+      "timestamp": "2026-01-15T21:10:00.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 102,
+      "number": 7,
+      "timestamp": "2026-01-15T21:10:42.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 103,
+      "number": 36,
+      "timestamp": "2026-01-15T21:11:24.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 104,
+      "number": 20,
+      "timestamp": "2026-01-15T21:12:06.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 105,
+      "number": 24,
+      "timestamp": "2026-01-15T21:12:48.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 106,
+      "number": 4,
+      "timestamp": "2026-01-15T21:13:30.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 107,
+      "number": 1,
+      "timestamp": "2026-01-15T21:14:12.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "pit-rotation"
+    },
+    {
+      "id": 108,
+      "number": 10,
+      "timestamp": "2026-01-15T21:14:54.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 109,
+      "number": 24,
+      "timestamp": "2026-01-15T21:15:36.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 110,
+      "number": 21,
+      "timestamp": "2026-01-15T21:16:18.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 111,
+      "number": 10,
+      "timestamp": "2026-01-15T21:17:00.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 112,
+      "number": 17,
+      "timestamp": "2026-01-15T21:17:42.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 113,
+      "number": 18,
+      "timestamp": "2026-01-15T21:18:24.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 114,
+      "number": 23,
+      "timestamp": "2026-01-15T21:19:06.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 115,
+      "number": 36,
+      "timestamp": "2026-01-15T21:19:48.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 116,
+      "number": 4,
+      "timestamp": "2026-01-15T21:20:30.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 117,
+      "number": 4,
+      "timestamp": "2026-01-15T21:21:12.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 118,
+      "number": 3,
+      "timestamp": "2026-01-15T21:21:54.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 119,
+      "number": 19,
+      "timestamp": "2026-01-15T21:22:36.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 120,
+      "number": 15,
+      "timestamp": "2026-01-15T21:23:18.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 121,
+      "number": 4,
+      "timestamp": "2026-01-15T21:24:00.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 122,
+      "number": 32,
+      "timestamp": "2026-01-15T21:24:42.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 123,
+      "number": 20,
+      "timestamp": "2026-01-15T21:25:24.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 124,
+      "number": 13,
+      "timestamp": "2026-01-15T21:26:06.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 125,
+      "number": 12,
+      "timestamp": "2026-01-15T21:26:48.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 126,
+      "number": 24,
+      "timestamp": "2026-01-15T21:27:30.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 127,
+      "number": 29,
+      "timestamp": "2026-01-15T21:28:12.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 128,
+      "number": 4,
+      "timestamp": "2026-01-15T21:28:54.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 129,
+      "number": 25,
+      "timestamp": "2026-01-15T21:29:36.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 130,
+      "number": 10,
+      "timestamp": "2026-01-15T21:30:18.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 131,
+      "number": 9,
+      "timestamp": "2026-01-15T21:31:00.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 132,
+      "number": 36,
+      "timestamp": "2026-01-15T21:31:42.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 133,
+      "number": 35,
+      "timestamp": "2026-01-15T21:32:24.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 134,
+      "number": 28,
+      "timestamp": "2026-01-15T21:33:06.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 135,
+      "number": 8,
+      "timestamp": "2026-01-15T21:33:48.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 136,
+      "number": 26,
+      "timestamp": "2026-01-15T21:34:30.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 137,
+      "number": 27,
+      "timestamp": "2026-01-15T21:35:12.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 138,
+      "number": 25,
+      "timestamp": "2026-01-15T21:35:54.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 139,
+      "number": 21,
+      "timestamp": "2026-01-15T21:36:36.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 140,
+      "number": 25,
+      "timestamp": "2026-01-15T21:37:18.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 141,
+      "number": 18,
+      "timestamp": "2026-01-15T21:38:00.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 142,
+      "number": 8,
+      "timestamp": "2026-01-15T21:38:42.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 143,
+      "number": 35,
+      "timestamp": "2026-01-15T21:39:24.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 144,
+      "number": 12,
+      "timestamp": "2026-01-15T21:40:06.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 145,
+      "number": 13,
+      "timestamp": "2026-01-15T21:40:48.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 146,
+      "number": 33,
+      "timestamp": "2026-01-15T21:41:30.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 147,
+      "number": 6,
+      "timestamp": "2026-01-15T21:42:12.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 148,
+      "number": 17,
+      "timestamp": "2026-01-15T21:42:54.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 149,
+      "number": 19,
+      "timestamp": "2026-01-15T21:43:36.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 150,
+      "number": 23,
+      "timestamp": "2026-01-15T21:44:18.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 151,
+      "number": 15,
+      "timestamp": "2026-01-15T21:45:00.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 152,
+      "number": 27,
+      "timestamp": "2026-01-15T21:45:42.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 153,
+      "number": 4,
+      "timestamp": "2026-01-15T21:46:24.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 154,
+      "number": 16,
+      "timestamp": "2026-01-15T21:47:06.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 155,
+      "number": 32,
+      "timestamp": "2026-01-15T21:47:48.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 156,
+      "number": 6,
+      "timestamp": "2026-01-15T21:48:30.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 157,
+      "number": 25,
+      "timestamp": "2026-01-15T21:49:12.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 158,
+      "number": 33,
+      "timestamp": "2026-01-15T21:49:54.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 159,
+      "number": 4,
+      "timestamp": "2026-01-15T21:50:36.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 160,
+      "number": 28,
+      "timestamp": "2026-01-15T21:51:18.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "pit-rotation"
+    },
+    {
+      "id": 161,
+      "number": 9,
+      "timestamp": "2026-01-15T21:52:00.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 162,
+      "number": 32,
+      "timestamp": "2026-01-15T21:52:42.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 163,
+      "number": 28,
+      "timestamp": "2026-01-15T21:53:24.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 164,
+      "number": 1,
+      "timestamp": "2026-01-15T21:54:06.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 165,
+      "number": 28,
+      "timestamp": "2026-01-15T21:54:48.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 166,
+      "number": 35,
+      "timestamp": "2026-01-15T21:55:30.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 167,
+      "number": 36,
+      "timestamp": "2026-01-15T21:56:12.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 168,
+      "number": 34,
+      "timestamp": "2026-01-15T21:56:54.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 169,
+      "number": 21,
+      "timestamp": "2026-01-15T21:57:36.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 170,
+      "number": 19,
+      "timestamp": "2026-01-15T21:58:18.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 171,
+      "number": 9,
+      "timestamp": "2026-01-15T21:59:00.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 172,
+      "number": 12,
+      "timestamp": "2026-01-15T21:59:42.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 173,
+      "number": 28,
+      "timestamp": "2026-01-15T22:00:24.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 174,
+      "number": 6,
+      "timestamp": "2026-01-15T22:01:06.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 175,
+      "number": 6,
+      "timestamp": "2026-01-15T22:01:48.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 176,
+      "number": 4,
+      "timestamp": "2026-01-15T22:02:30.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 177,
+      "number": 28,
+      "timestamp": "2026-01-15T22:03:12.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 178,
+      "number": 36,
+      "timestamp": "2026-01-15T22:03:54.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 179,
+      "number": 4,
+      "timestamp": "2026-01-15T22:04:36.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 180,
+      "number": 30,
+      "timestamp": "2026-01-15T22:05:18.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 181,
+      "number": 34,
+      "timestamp": "2026-01-15T22:06:00.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 182,
+      "number": 0,
+      "timestamp": "2026-01-15T22:06:42.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 183,
+      "number": 11,
+      "timestamp": "2026-01-15T22:07:24.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 184,
+      "number": 33,
+      "timestamp": "2026-01-15T22:08:06.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 185,
+      "number": 7,
+      "timestamp": "2026-01-15T22:08:48.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-ALPHA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 186,
+      "number": 24,
+      "timestamp": "2026-01-15T22:09:30.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 187,
+      "number": 21,
+      "timestamp": "2026-01-15T22:10:12.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 188,
+      "number": 14,
+      "timestamp": "2026-01-15T22:10:54.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 189,
+      "number": 30,
+      "timestamp": "2026-01-15T22:11:36.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 190,
+      "number": 17,
+      "timestamp": "2026-01-15T22:12:18.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 191,
+      "number": 18,
+      "timestamp": "2026-01-15T22:13:00.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 192,
+      "number": 11,
+      "timestamp": "2026-01-15T22:13:42.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 193,
+      "number": 5,
+      "timestamp": "2026-01-15T22:14:24.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 194,
+      "number": 15,
+      "timestamp": "2026-01-15T22:15:06.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 195,
+      "number": 12,
+      "timestamp": "2026-01-15T22:15:48.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 196,
+      "number": 20,
+      "timestamp": "2026-01-15T22:16:30.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 197,
+      "number": 16,
+      "timestamp": "2026-01-15T22:17:12.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 198,
+      "number": 30,
+      "timestamp": "2026-01-15T22:17:54.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 199,
+      "number": 12,
+      "timestamp": "2026-01-15T22:18:36.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 200,
+      "number": 11,
+      "timestamp": "2026-01-15T22:19:18.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 201,
+      "number": 30,
+      "timestamp": "2026-01-15T22:20:00.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 202,
+      "number": 36,
+      "timestamp": "2026-01-15T22:20:42.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 203,
+      "number": 25,
+      "timestamp": "2026-01-15T22:21:24.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 204,
+      "number": 4,
+      "timestamp": "2026-01-15T22:22:06.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 205,
+      "number": 8,
+      "timestamp": "2026-01-15T22:22:48.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 206,
+      "number": 2,
+      "timestamp": "2026-01-15T22:23:30.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 207,
+      "number": 0,
+      "timestamp": "2026-01-15T22:24:12.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 208,
+      "number": 14,
+      "timestamp": "2026-01-15T22:24:54.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 209,
+      "number": 15,
+      "timestamp": "2026-01-15T22:25:36.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 210,
+      "number": 27,
+      "timestamp": "2026-01-15T22:26:18.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 211,
+      "number": 19,
+      "timestamp": "2026-01-15T22:27:00.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 212,
+      "number": 23,
+      "timestamp": "2026-01-15T22:27:42.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 213,
+      "number": 4,
+      "timestamp": "2026-01-15T22:28:24.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "pit-rotation"
+    },
+    {
+      "id": 214,
+      "number": 16,
+      "timestamp": "2026-01-15T22:29:06.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 215,
+      "number": 16,
+      "timestamp": "2026-01-15T22:29:48.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 216,
+      "number": 2,
+      "timestamp": "2026-01-15T22:30:30.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 217,
+      "number": 4,
+      "timestamp": "2026-01-15T22:31:12.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 218,
+      "number": 1,
+      "timestamp": "2026-01-15T22:31:54.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 219,
+      "number": 16,
+      "timestamp": "2026-01-15T22:32:36.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 220,
+      "number": 0,
+      "timestamp": "2026-01-15T22:33:18.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 221,
+      "number": 22,
+      "timestamp": "2026-01-15T22:34:00.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 222,
+      "number": 4,
+      "timestamp": "2026-01-15T22:34:42.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 223,
+      "number": 6,
+      "timestamp": "2026-01-15T22:35:24.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 224,
+      "number": 20,
+      "timestamp": "2026-01-15T22:36:06.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 225,
+      "number": 11,
+      "timestamp": "2026-01-15T22:36:48.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 226,
+      "number": 34,
+      "timestamp": "2026-01-15T22:37:30.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 227,
+      "number": 28,
+      "timestamp": "2026-01-15T22:38:12.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 228,
+      "number": 2,
+      "timestamp": "2026-01-15T22:38:54.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 229,
+      "number": 33,
+      "timestamp": "2026-01-15T22:39:36.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 230,
+      "number": 26,
+      "timestamp": "2026-01-15T22:40:18.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 231,
+      "number": 21,
+      "timestamp": "2026-01-15T22:41:00.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 232,
+      "number": 6,
+      "timestamp": "2026-01-15T22:41:42.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 233,
+      "number": 16,
+      "timestamp": "2026-01-15T22:42:24.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 234,
+      "number": 25,
+      "timestamp": "2026-01-15T22:43:06.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 235,
+      "number": 25,
+      "timestamp": "2026-01-15T22:43:48.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 236,
+      "number": 5,
+      "timestamp": "2026-01-15T22:44:30.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 237,
+      "number": 31,
+      "timestamp": "2026-01-15T22:45:12.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 238,
+      "number": 27,
+      "timestamp": "2026-01-15T22:45:54.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 239,
+      "number": 32,
+      "timestamp": "2026-01-15T22:46:36.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 240,
+      "number": 3,
+      "timestamp": "2026-01-15T22:47:18.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 241,
+      "number": 12,
+      "timestamp": "2026-01-15T22:48:00.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 242,
+      "number": 13,
+      "timestamp": "2026-01-15T22:48:42.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 243,
+      "number": 8,
+      "timestamp": "2026-01-15T22:49:24.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 244,
+      "number": 20,
+      "timestamp": "2026-01-15T22:50:06.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 245,
+      "number": 3,
+      "timestamp": "2026-01-15T22:50:48.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 246,
+      "number": 14,
+      "timestamp": "2026-01-15T22:51:30.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 247,
+      "number": 6,
+      "timestamp": "2026-01-15T22:52:12.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 248,
+      "number": 28,
+      "timestamp": "2026-01-15T22:52:54.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 249,
+      "number": 36,
+      "timestamp": "2026-01-15T22:53:36.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 250,
+      "number": 10,
+      "timestamp": "2026-01-15T22:54:18.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 251,
+      "number": 13,
+      "timestamp": "2026-01-15T22:55:00.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 252,
+      "number": 10,
+      "timestamp": "2026-01-15T22:55:42.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 253,
+      "number": 4,
+      "timestamp": "2026-01-15T22:56:24.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 254,
+      "number": 32,
+      "timestamp": "2026-01-15T22:57:06.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 255,
+      "number": 22,
+      "timestamp": "2026-01-15T22:57:48.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 256,
+      "number": 18,
+      "timestamp": "2026-01-15T22:58:30.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 257,
+      "number": 29,
+      "timestamp": "2026-01-15T22:59:12.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 258,
+      "number": 27,
+      "timestamp": "2026-01-15T22:59:54.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 259,
+      "number": 1,
+      "timestamp": "2026-01-15T23:00:36.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 260,
+      "number": 15,
+      "timestamp": "2026-01-15T23:01:18.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 261,
+      "number": 9,
+      "timestamp": "2026-01-15T23:02:00.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 262,
+      "number": 5,
+      "timestamp": "2026-01-15T23:02:42.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 263,
+      "number": 9,
+      "timestamp": "2026-01-15T23:03:24.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 264,
+      "number": 3,
+      "timestamp": "2026-01-15T23:04:06.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 265,
+      "number": 22,
+      "timestamp": "2026-01-15T23:04:48.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 266,
+      "number": 17,
+      "timestamp": "2026-01-15T23:05:30.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "pit-rotation"
+    },
+    {
+      "id": 267,
+      "number": 12,
+      "timestamp": "2026-01-15T23:06:12.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 268,
+      "number": 29,
+      "timestamp": "2026-01-15T23:06:54.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 269,
+      "number": 30,
+      "timestamp": "2026-01-15T23:07:36.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 270,
+      "number": 13,
+      "timestamp": "2026-01-15T23:08:18.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 271,
+      "number": 12,
+      "timestamp": "2026-01-15T23:09:00.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 272,
+      "number": 13,
+      "timestamp": "2026-01-15T23:09:42.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 273,
+      "number": 27,
+      "timestamp": "2026-01-15T23:10:24.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 274,
+      "number": 8,
+      "timestamp": "2026-01-15T23:11:06.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 275,
+      "number": 14,
+      "timestamp": "2026-01-15T23:11:48.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 276,
+      "number": 20,
+      "timestamp": "2026-01-15T23:12:30.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 277,
+      "number": 6,
+      "timestamp": "2026-01-15T23:13:12.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 278,
+      "number": 19,
+      "timestamp": "2026-01-15T23:13:54.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 279,
+      "number": 8,
+      "timestamp": "2026-01-15T23:14:36.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 280,
+      "number": 23,
+      "timestamp": "2026-01-15T23:15:18.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 281,
+      "number": 2,
+      "timestamp": "2026-01-15T23:16:00.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 282,
+      "number": 13,
+      "timestamp": "2026-01-15T23:16:42.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 283,
+      "number": 20,
+      "timestamp": "2026-01-15T23:17:24.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 284,
+      "number": 25,
+      "timestamp": "2026-01-15T23:18:06.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 285,
+      "number": 25,
+      "timestamp": "2026-01-15T23:18:48.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 286,
+      "number": 35,
+      "timestamp": "2026-01-15T23:19:30.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 287,
+      "number": 20,
+      "timestamp": "2026-01-15T23:20:12.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 288,
+      "number": 16,
+      "timestamp": "2026-01-15T23:20:54.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 289,
+      "number": 0,
+      "timestamp": "2026-01-15T23:21:36.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 290,
+      "number": 13,
+      "timestamp": "2026-01-15T23:22:18.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 291,
+      "number": 16,
+      "timestamp": "2026-01-15T23:23:00.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 292,
+      "number": 22,
+      "timestamp": "2026-01-15T23:23:42.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 293,
+      "number": 34,
+      "timestamp": "2026-01-15T23:24:24.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 294,
+      "number": 36,
+      "timestamp": "2026-01-15T23:25:06.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 295,
+      "number": 5,
+      "timestamp": "2026-01-15T23:25:48.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 296,
+      "number": 34,
+      "timestamp": "2026-01-15T23:26:30.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 297,
+      "number": 28,
+      "timestamp": "2026-01-15T23:27:12.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 298,
+      "number": 16,
+      "timestamp": "2026-01-15T23:27:54.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 299,
+      "number": 35,
+      "timestamp": "2026-01-15T23:28:36.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 300,
+      "number": 24,
+      "timestamp": "2026-01-15T23:29:18.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 301,
+      "number": 24,
+      "timestamp": "2026-01-15T23:30:00.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 302,
+      "number": 11,
+      "timestamp": "2026-01-15T23:30:42.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 303,
+      "number": 9,
+      "timestamp": "2026-01-15T23:31:24.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 304,
+      "number": 22,
+      "timestamp": "2026-01-15T23:32:06.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 305,
+      "number": 6,
+      "timestamp": "2026-01-15T23:32:48.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 306,
+      "number": 2,
+      "timestamp": "2026-01-15T23:33:30.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 307,
+      "number": 14,
+      "timestamp": "2026-01-15T23:34:12.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 308,
+      "number": 29,
+      "timestamp": "2026-01-15T23:34:54.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 309,
+      "number": 32,
+      "timestamp": "2026-01-15T23:35:36.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 310,
+      "number": 30,
+      "timestamp": "2026-01-15T23:36:18.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 311,
+      "number": 19,
+      "timestamp": "2026-01-15T23:37:00.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 312,
+      "number": 26,
+      "timestamp": "2026-01-15T23:37:42.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 313,
+      "number": 35,
+      "timestamp": "2026-01-15T23:38:24.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 314,
+      "number": 20,
+      "timestamp": "2026-01-15T23:39:06.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 315,
+      "number": 18,
+      "timestamp": "2026-01-15T23:39:48.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 316,
+      "number": 0,
+      "timestamp": "2026-01-15T23:40:30.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 317,
+      "number": 35,
+      "timestamp": "2026-01-15T23:41:12.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 318,
+      "number": 34,
+      "timestamp": "2026-01-15T23:41:54.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 319,
+      "number": 36,
+      "timestamp": "2026-01-15T23:42:36.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "pit-rotation"
+    },
+    {
+      "id": 320,
+      "number": 33,
+      "timestamp": "2026-01-15T23:43:18.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 321,
+      "number": 22,
+      "timestamp": "2026-01-15T23:44:00.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 322,
+      "number": 22,
+      "timestamp": "2026-01-15T23:44:42.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 323,
+      "number": 17,
+      "timestamp": "2026-01-15T23:45:24.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 324,
+      "number": 36,
+      "timestamp": "2026-01-15T23:46:06.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 325,
+      "number": 22,
+      "timestamp": "2026-01-15T23:46:48.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 326,
+      "number": 9,
+      "timestamp": "2026-01-15T23:47:30.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 327,
+      "number": 12,
+      "timestamp": "2026-01-15T23:48:12.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 328,
+      "number": 28,
+      "timestamp": "2026-01-15T23:48:54.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 329,
+      "number": 21,
+      "timestamp": "2026-01-15T23:49:36.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 330,
+      "number": 35,
+      "timestamp": "2026-01-15T23:50:18.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 331,
+      "number": 5,
+      "timestamp": "2026-01-15T23:51:00.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 332,
+      "number": 24,
+      "timestamp": "2026-01-15T23:51:42.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 333,
+      "number": 1,
+      "timestamp": "2026-01-15T23:52:24.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 334,
+      "number": 8,
+      "timestamp": "2026-01-15T23:53:06.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 335,
+      "number": 29,
+      "timestamp": "2026-01-15T23:53:48.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 336,
+      "number": 17,
+      "timestamp": "2026-01-15T23:54:30.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 337,
+      "number": 13,
+      "timestamp": "2026-01-15T23:55:12.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 338,
+      "number": 27,
+      "timestamp": "2026-01-15T23:55:54.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 339,
+      "number": 33,
+      "timestamp": "2026-01-15T23:56:36.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 340,
+      "number": 26,
+      "timestamp": "2026-01-15T23:57:18.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 341,
+      "number": 36,
+      "timestamp": "2026-01-15T23:58:00.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 342,
+      "number": 16,
+      "timestamp": "2026-01-15T23:58:42.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 343,
+      "number": 7,
+      "timestamp": "2026-01-15T23:59:24.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 344,
+      "number": 5,
+      "timestamp": "2026-01-16T00:00:06.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 345,
+      "number": 16,
+      "timestamp": "2026-01-16T00:00:48.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 346,
+      "number": 10,
+      "timestamp": "2026-01-16T00:01:30.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 347,
+      "number": 32,
+      "timestamp": "2026-01-16T00:02:12.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 348,
+      "number": 7,
+      "timestamp": "2026-01-16T00:02:54.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 349,
+      "number": 26,
+      "timestamp": "2026-01-16T00:03:36.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 350,
+      "number": 18,
+      "timestamp": "2026-01-16T00:04:18.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 351,
+      "number": 6,
+      "timestamp": "2026-01-16T00:05:00.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 352,
+      "number": 23,
+      "timestamp": "2026-01-16T00:05:42.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 353,
+      "number": 15,
+      "timestamp": "2026-01-16T00:06:24.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 354,
+      "number": 19,
+      "timestamp": "2026-01-16T00:07:06.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 355,
+      "number": 33,
+      "timestamp": "2026-01-16T00:07:48.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 356,
+      "number": 3,
+      "timestamp": "2026-01-16T00:08:30.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 357,
+      "number": 6,
+      "timestamp": "2026-01-16T00:09:12.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 358,
+      "number": 12,
+      "timestamp": "2026-01-16T00:09:54.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 359,
+      "number": 4,
+      "timestamp": "2026-01-16T00:10:36.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 360,
+      "number": 35,
+      "timestamp": "2026-01-16T00:11:18.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 361,
+      "number": 1,
+      "timestamp": "2026-01-16T00:12:00.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 362,
+      "number": 21,
+      "timestamp": "2026-01-16T00:12:42.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 363,
+      "number": 26,
+      "timestamp": "2026-01-16T00:13:24.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 364,
+      "number": 31,
+      "timestamp": "2026-01-16T00:14:06.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 365,
+      "number": 35,
+      "timestamp": "2026-01-16T00:14:48.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 366,
+      "number": 35,
+      "timestamp": "2026-01-16T00:15:30.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 367,
+      "number": 9,
+      "timestamp": "2026-01-16T00:16:12.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 368,
+      "number": 31,
+      "timestamp": "2026-01-16T00:16:54.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 369,
+      "number": 12,
+      "timestamp": "2026-01-16T00:17:36.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    },
+    {
+      "id": 370,
+      "number": 15,
+      "timestamp": "2026-01-16T00:18:18.000Z",
+      "tableId": "EU-17",
+      "dealerId": "D-BETA",
+      "sourceNote": "live-feed"
+    }
+  ]
+}

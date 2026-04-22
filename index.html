@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Roulette Forensics Lab · by Viorel Brisc · LiMiT</title>
+    <meta
+      name="description"
+      content="Roulette Forensics Lab is a premium roulette intelligence workstation for session reconstruction, wheel heatmaps, anomaly detection, benchmark fixtures, and exportable forensic reports."
+    />
+    <meta name="author" content="Viorel Brisc" />
+    <meta name="theme-color" content="#08111b" />
+    <meta name="color-scheme" content="dark" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Roulette Forensics Lab" />
+    <meta
+      property="og:description"
+      content="Wheel-order analytics, anomaly review, benchmark fixtures, and standalone forensic report export."
+    />
+    <meta property="og:url" content="https://limitwebdesign.github.io/roulette-forensics-lab/" />
+    <meta property="og:image" content="https://limitwebdesign.github.io/roulette-forensics-lab/assets/social-preview.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Roulette Forensics Lab" />
+    <meta
+      name="twitter:description"
+      content="Premium roulette forensics workspace by Viorel Brisc / LiMiT."
+    />
+    <meta name="twitter:image" content="https://limitwebdesign.github.io/roulette-forensics-lab/assets/social-preview.png" />
+    <link rel="canonical" href="https://limitwebdesign.github.io/roulette-forensics-lab/" />
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="stylesheet" href="./styles/main.css" />
+
+  </head>
+  <body>
+    <div class="background-orb orb-a"></div>
+    <div class="background-orb orb-b"></div>
+    <div class="background-grid"></div>
+
+    <main class="app-shell" id="app">
+      <section class="hero-panel panel">
+        <div class="hero-copy">
+          <div class="eyebrow-row">
+            <span class="eyebrow">Roulette Forensics Lab</span>
+            <span class="credit-chip">Created by Viorel Brisc · LiMiT</span>
+          </div>
+
+          <h1 id="sessionName">Loading session…</h1>
+          <p class="hero-description" id="sessionDescription">
+            A wheel-side analytics workspace for session reconstruction, anomaly review, and exportable forensics reports.
+          </p>
+          <div class="headline-box">
+            <h2 id="sessionHeadline">Loading analysis…</h2>
+            <p id="sessionVerdict">Preparing workspace.</p>
+          </div>
+          <div class="meta-row" id="sessionMeta"></div>
+          <div class="warning-row" id="warnings"></div>
+        </div>
+
+        <div class="hero-controls card-surface">
+          <div class="control-block">
+            <label for="demoSelect">Research fixture</label>
+            <div class="input-row">
+              <select id="demoSelect">
+                <option value="sectorBias">Sector Pressure Benchmark</option>
+                <option value="clusterBurst">Cluster Compression Benchmark</option>
+                <option value="balanced">Balanced Reference Benchmark</option>
+              </select>
+              <button id="loadDemo" class="button button-primary">Load</button>
+            </div>
+            <div class="shortcut-row">
+              <button class="button button-ghost" data-demo-shortcut="sectorBias">Sector pressure</button>
+              <button class="button button-ghost" data-demo-shortcut="clusterBurst">Cluster compression</button>
+              <button class="button button-ghost" data-demo-shortcut="balanced">Balanced reference</button>
+            </div>
+          </div>
+
+          <div class="control-block">
+            <label for="fileInput">Import CSV / JSON</label>
+            <input id="fileInput" type="file" accept=".csv,.json,.txt" />
+          </div>
+
+          <div class="control-block">
+            <label for="rawInput">Paste session data</label>
+            <textarea
+              id="rawInput"
+              placeholder='Example CSV:
+number,timestamp,dealerId,tableId
+32,2026-01-01T20:00:00Z,D-ALPHA,EU-17
+15,2026-01-01T20:01:00Z,D-ALPHA,EU-17
+19,2026-01-01T20:02:00Z,D-ALPHA,EU-17'
+            ></textarea>
+            <div class="input-row compact-row">
+              <button id="analyzeRaw" class="button button-primary">Analyze pasted data</button>
+              <button id="downloadSample" class="button button-ghost">Download fixture CSV</button>
+            </div>
+          </div>
+
+          <div class="control-block">
+            <label>Exports</label>
+            <div class="input-row compact-row">
+              <button id="exportReport" class="button button-primary">Export HTML report</button>
+              <button id="exportJson" class="button button-ghost">Export JSON</button>
+              <button id="resetApp" class="button button-ghost danger">Reset</button>
+            </div>
+          </div>
+
+          <div class="status-row" id="statusLine" data-tone="neutral">
+            Ready for benchmark fixtures or imported sessions.
+          </div>
+        </div>
+      </section>
+
+      <section class="metrics-grid" id="metricCards"></section>
+
+      <section class="workspace-grid">
+        <article class="panel wheel-panel">
+          <div class="panel-header">
+            <div>
+              <span class="section-kicker">Wheel intelligence</span>
+              <h3>Heatmap</h3>
+            </div>
+          </div>
+          <div id="wheelHeatmap"></div>
+        </article>
+
+        <article class="panel breakdown-panel">
+          <div class="panel-header">
+            <div>
+              <span class="section-kicker">Distribution layers</span>
+              <h3>Breakdowns</h3>
+            </div>
+          </div>
+          <div id="breakdownsPanel" class="breakdown-stack"></div>
+        </article>
+      </section>
+
+      <section class="two-column-grid">
+        <article class="panel">
+          <div class="panel-header">
+            <div>
+              <span class="section-kicker">Anomaly engine</span>
+              <h3>Flags</h3>
+            </div>
+          </div>
+          <div id="anomalyList" class="anomaly-list"></div>
+        </article>
+
+        <article class="panel">
+          <div class="panel-header">
+            <div>
+              <span class="section-kicker">Timeline</span>
+              <h3>Recent output path</h3>
+            </div>
+          </div>
+          <div id="timelinePanel"></div>
+        </article>
+      </section>
+
+      <section class="two-column-grid">
+        <article class="panel table-panel">
+          <div class="panel-header">
+            <div>
+              <span class="section-kicker">Pocket ranking</span>
+              <h3>Hot numbers</h3>
+            </div>
+          </div>
+          <table id="hotNumbers">
+            <thead>
+              <tr>
+                <th>Number</th>
+                <th>Hits</th>
+                <th>Share</th>
+                <th>Z-score</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </article>
+
+        <article class="panel table-panel">
+          <div class="panel-header">
+            <div>
+              <span class="section-kicker">Pocket ranking</span>
+              <h3>Cold numbers</h3>
+            </div>
+          </div>
+          <table id="coldNumbers">
+            <thead>
+              <tr>
+                <th>Number</th>
+                <th>Hits</th>
+                <th>Share</th>
+                <th>Z-score</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </article>
+      </section>
+
+      <section class="two-column-grid">
+        <article class="panel table-panel">
+          <div class="panel-header">
+            <div>
+              <span class="section-kicker">Sector scan</span>
+              <h3>Top 5-pocket arcs</h3>
+            </div>
+          </div>
+          <table id="sectorTable">
+            <thead>
+              <tr>
+                <th>Arc</th>
+                <th>Hits</th>
+                <th>Expected</th>
+                <th>Ratio</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </article>
+
+        <article class="panel table-panel">
+          <div class="panel-header">
+            <div>
+              <span class="section-kicker">Streak engine</span>
+              <h3>Runs & gaps</h3>
+            </div>
+          </div>
+          <table id="streakTable">
+            <tbody></tbody>
+          </table>
+        </article>
+      </section>
+
+      <section class="two-column-grid">
+        <article class="panel">
+          <div class="panel-header">
+            <div>
+              <span class="section-kicker">Phase comparison</span>
+              <h3>Session halves</h3>
+            </div>
+          </div>
+          <div id="segmentCards" class="card-row"></div>
+        </article>
+
+        <article class="panel">
+          <div class="panel-header">
+            <div>
+              <span class="section-kicker">Dealer segmentation</span>
+              <h3>Dealer groups</h3>
+            </div>
+          </div>
+          <div id="dealerCards" class="card-row"></div>
+        </article>
+      </section>
+
+      <section class="panel notes-panel">
+        <div class="panel-header">
+          <div>
+            <span class="section-kicker">Analyst notes</span>
+            <h3>Session narrative</h3>
+          </div>
+        </div>
+        <ul id="notesList" class="notes-list"></ul>
+      </section>
+
+      <footer class="app-footer">
+        <span>Roulette Forensics Lab · Version 1.2.0</span>
+        <span class="footer-links">
+          <span>By <a id="footerCreator" href="https://www.limit.ro/viorel-brisc.html" target="_blank" rel="noreferrer">Viorel Brisc</a></span>
+          <span>·</span>
+          <a id="footerRepo" href="#" target="_blank" rel="noreferrer">Project repo</a>
+          <span>·</span>
+          <a id="footerOrg" href="https://www.limit.agency" target="_blank" rel="noreferrer">LiMiT Technologies</a>
+          <span>·</span>
+          <a id="footerBrand" href="https://www.limit.ro" target="_blank" rel="noreferrer">limit.ro</a>
+        </span>
+      </footer>
+    </main>
+
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>

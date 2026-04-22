@@ -1,0 +1,677 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sector Pressure Benchmark — Roulette Forensics Report</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #07101b;
+      --panel: rgba(13, 21, 34, 0.92);
+      --muted: rgba(198, 214, 244, 0.72);
+      --line: rgba(255,255,255,0.08);
+      --accent: #74f3ff;
+      --text: #eef6ff;
+      --shadow: 0 24px 70px rgba(0, 0, 0, 0.35);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(116,243,255,0.12), transparent 28%),
+        radial-gradient(circle at top right, rgba(120,132,255,0.16), transparent 24%),
+        linear-gradient(180deg, #08111c 0%, #050b13 100%);
+      color: var(--text);
+      padding: 38px;
+    }
+    a { color: #9aefff; text-decoration: none; }
+    .shell {
+      max-width: 1320px;
+      margin: 0 auto;
+      display: grid;
+      gap: 20px;
+    }
+    .hero, .panel {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      box-shadow: var(--shadow);
+      padding: 24px;
+      backdrop-filter: blur(18px);
+    }
+    .hero h1 { margin: 0 0 8px; font-size: 34px; }
+    .muted { color: var(--muted); }
+    .hero-grid, .grid { display: grid; gap: 20px; }
+    .hero-grid { grid-template-columns: 1.15fr 0.85fr; align-items: center; }
+    .grid.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-top: 18px; }
+    .hero-links { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; }
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: rgba(255,255,255,0.03);
+      padding: 8px 12px;
+      color: var(--muted);
+      font-size: 12px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .card {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 16px;
+    }
+    .card .label { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; }
+    .card .value { font-size: 28px; font-weight: 800; margin-top: 8px; }
+    h2 { margin: 0 0 16px; font-size: 22px; }
+    h3 { margin: 0 0 10px; font-size: 16px; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { padding: 10px 12px; border-bottom: 1px solid var(--line); text-align: left; }
+    th { color: var(--muted); font-weight: 600; font-size: 12px; text-transform: uppercase; letter-spacing: 0.07em; }
+    .mini-bar-row { display: grid; grid-template-columns: 112px 1fr 48px; gap: 12px; align-items: center; margin-bottom: 10px; }
+    .mini-bar-track { height: 12px; border-radius: 999px; background: rgba(255,255,255,0.06); overflow: hidden; }
+    .mini-bar-fill { height: 100%; border-radius: inherit; background: linear-gradient(90deg, rgba(116,243,255,0.72), rgba(169,122,255,0.92)); }
+    .mini-bar-label, .mini-bar-value { font-size: 13px; }
+    .anomaly {
+      display: flex; justify-content: space-between; gap: 18px; align-items: center;
+      padding: 16px; border-radius: 18px; border: 1px solid var(--line); background: rgba(255,255,255,0.03); margin-bottom: 12px;
+    }
+    .anomaly p { margin: 6px 0 0; color: var(--muted); }
+    .anomaly-side { text-align: right; min-width: 120px; }
+    .score { display: block; font-size: 28px; font-weight: 800; }
+    .metric { color: var(--muted); font-size: 13px; }
+    .footer-note { text-align: center; color: var(--muted); font-size: 13px; padding-bottom: 12px; }
+    @media (max-width: 980px) {
+      body { padding: 18px; }
+      .hero-grid, .grid.two, .cards { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <div class="hero-links">
+            <span class="chip">Roulette Forensics Report</span>
+            <a class="chip" href="https://github.com/limitwebdesign">Viorel Brisc</a>
+            <a class="chip" href="https://www.limit.ro/viorel-brisc.html">Viorel Brisc Bio</a>
+            <a class="chip" href="https://github.com/limitwebdesign/roulette-forensics-lab">Repo</a>
+            <a class="chip" href="https://www.limit.ro/">limit.ro</a>
+          </div>
+          <div class="muted">Created by Viorel Brisc · LiMiT</div>
+          <h1>Sector Pressure Benchmark</h1>
+          <p class="muted">Synthetic fixture with deliberate pressure on a contiguous wheel arc for anomaly review.</p>
+          <p>Critical concentration detected — Prioritize manual review of sector concentration and transition clustering.</p>
+          <div class="cards">
+            <div class="card"><div class="label">Spins</div><div class="value">520</div></div>
+            <div class="card"><div class="label">Anomaly score</div><div class="value">77</div></div>
+            <div class="card"><div class="label">Normalized entropy</div><div class="value">0.977</div></div>
+            <div class="card"><div class="label">Locality lift</div><div class="value">1.15×</div></div>
+          </div>
+        </div>
+        <div>
+    <svg viewBox="0 0 420 420" role="img" aria-label="Wheel heatmap" class="wheel-svg">
+      <defs>
+        <radialGradient id="wheelCenterGlow" cx="50%" cy="50%" r="60%">
+          <stop offset="0%" stop-color="rgba(116,243,255,0.28)" />
+          <stop offset="100%" stop-color="rgba(13,20,32,0)" />
+        </radialGradient>
+      </defs>
+      <circle cx="210" cy="210" r="203.20000000000002" fill="rgba(9,14,23,0.75)" stroke="rgba(255,255,255,0.06)" stroke-width="1" />
+      
+      <g>
+        <path d="M 242.65095848618125 19.579006120822697 A 193.20000000000002 193.20000000000002 0 0 0 210 16.799999999999983 L 210 88.2 A 121.8 121.8 0 0 1 230.58429991520123 89.95198211964912 Z" fill="rgb(80, 218, 171)" fill-opacity="0.722" stroke="rgba(255,255,255,0.08)" stroke-width="1.2" />
+        <text x="223.3569331048927" y="53.067395554552064" text-anchor="middle" dominant-baseline="middle" fill="white" font-size="17" font-weight="700">0</text>
+      </g>
+    
+      <g>
+        <path d="M 274.36260834416555 27.83607753691851 A 193.20000000000002 193.20000000000002 0 0 0 242.65095848618125 19.579006120822697 L 230.58429991520123 89.95198211964912 A 121.8 121.8 0 0 1 250.5764269995826 95.15752714283995 Z" fill="rgb(201, 158, 196)" fill-opacity="0.9146666666666667" stroke="rgba(255,255,255,0.08)" stroke-width="1.2" />
+        <text x="249.6865446681572" y="57.582060857973914" text-anchor="middle" dominant-baseline="middle" fill="white" font-size="13" font-weight="700">32</text>
+      </g>
+    
+      <g>
+        <path d="M 304.2226631447942 41.33367333725843 A 193.20000000000002 193.20000000000002 0 0 0 274.36260834416555 27.83607753691851 L 250.5764269995826 95.15752714283995 A 121.8 121.8 0 0 1 269.4012441565007 103.66688101696728 Z" fill="rgb(101, 162, 188)" fill-opacity="0.9033333333333333" stroke="rgba(255,255,255,0.08)" stroke-width="1.2" />
+        <text x="274.87444659842885" y="66.48151276386864" text-anchor="middle" dominant-baseline="middle" fill="white" font-size="13" font-weight="700">15</text>
+      </g>
+    
+      <g>
+        <path d="M 331.3721034775181 59.6834922656775 A 193.20000000000002 193.20000000000002 0 0 0 304.2226631447942 41.33367333725843 L 269.4012441565007 103.66688101696728 A 121.8 121.8 0 0 1 286.5171956706092 115.23524512401409 Z" fill="rgb(192, 168, 205)" fill-opacity="0.96" stroke="rgba(255,255,255,0.08)" stroke-width="1.2" />
+        <text x="298.1960288166713" y="79.50973024409487" text-anchor="middle" dominant-baseline="middle" fill="white" font-size="13" font-weight="700">19</text>
+      </g>
+    
+      <g>
+        <path d="M 355.0298893748264 82.35764344103627 A 193.20000000000002 193.20000000000002 0 0 0 331.3721034775181 59.6834922656775 L 286.5171956706092 115.23524512401409 A 121.8 121.8 0 0 1 301.43188677978185 129.5298186910881 Z" fill="rgb(100, 155, 182)" fill-opacity="0.8693333333333333" stroke="rgba(255,255,255,0.08)" stroke-width="1.2" />
+        <text x="318.98037186396357" y="96.2919152021624" text-anchor="middle" dominant-baseline="middle" fill="white" font-size="13" font-weight="700">4</text>
+      </g>
+    
+      <g>
+        <path d="M 374.51542941007574 108.70383281674282 A 193.20000000000002 193.20000000000002 0 0 0 355.0298893748264 82.35764344103627 L 301.43188677978185 129.5298186910881 A 121.8 121.8 0 0 1 313.7162489759173 146.13937286272918 Z" fill="rgb(207, 151, 190)" fill-opacity="0.8806666666666667" stroke="rgba(255,255,255,0.08)" stroke-width="1.2" />
+        <text x="336.62954803279314" y="116.34527473207484" text-anchor="middle" dominant-baseline="middle" fill="white" font-size="13" font-weight="700">21</text>
+      </g>
+    
+      <g>
+        <path d="M 389.26816007368564 137.9641284928444 A 193.20000000000002 193.20000000000002 0 0 0 374.51542941007574 108.70383281674283 L 313.7162489759173 146.13937286272918 A 121.8 121.8 0 0 1 323.01688352471484 164.58608100635843 Z" fill="rgb(100, 155, 182)" fill-opacity="0.8693333333333333" stroke="rgba(255,255,255,0.08)" stroke-width="1.2" />
+        <text x="350.635822658557" y="139.09291019121645" text-anchor="middle" dominant-baseline="middle" fill="white" font-size="13" font-weight="700">2</text>
+      </g>
+    
+      <g>
+        <path d="M 398.863672164693 169.29676503682566 A 193.20000000000002 193.20000000000002 0 0 0 389.26816007368564 137.9641284928444 L 323.01688352471484 164.58608100635843 A 121.8 121.8 0 0 1 329.06622810382817 184.33926491452053 Z" fill="rgb(205, 153, 192)" fill-opacity="0.892" stroke="rgba(255,255,255,0.08)" stroke-width="1.2" />
+        <text x="360.59626072143203" y="163.88041352394333" text-anchor="middle" dominant-baseline="middle" fill="white" font-size="13" font-weight="700">25</text>
+      </g>
+    
+      <g>
+        <path d="M 403.02592027074445 201.80035954250414 A 193.20000000000002 193.20000000000002 0 0 0 398.863672164693 169.29676503682566 L 329.06622810382817 184.33926491452053 A 121.8 121.8 0 0 1 331.6902540837302 204.83066145070913 Z" fill="rgb(95, 120, 148)" fill-opacity="0.6993333333333334" stroke="rgba(255,255,255,0.08)" stroke-width="1.2" />
+        <text x="366.2243185532731" y="189.9946933898666" text-anchor="middle" dominant-baseline="middle" fill="white" font-size="13" font-weight="700">17</text>
+      </g>
+    
+      <g>
+        <path d="M 401.63516409201503 234.53984277509696 A 193.20000000000002 193.20000000000002 0 0 0 403.02592027074445 201.80035954250414 L 331.6902540837302 204.83066145070913 A 121.8 121.8 0 0 1 330.8134730145312 225.47077044516982 Z" fill="rgb(215, 141, 182)" fill-opacity="0.8353333333333334" stroke="rgba(255,255,255,0.08)" stroke-width="1.2" />
+        <text x="367.35808717723734" y="216.68448950339337" text-anchor="middle" dominant-baseline="middle" fill="white" font-size="13" font-weight="700">34</text>
+      </g>
+    
+      <g>
+        <path d="M 394.7314131516233 266.5733594106295 A 193.20000000000002 193.20000000000002 0 0 0 401.63516409201503 234.53984277509696 L 330.8134730145312 225.47077044516982 A 121.8 121.8 0 0 1 326.46110829124075 245.66581354148383 Z" fill="rgb(95, 125, 152)" fill-opacity="0.722" stroke="rgba(255,255,255,0.08)" stroke-width="1.2" />
+        <text x="363.96495013426056" y="243.18198502432688" text-anchor="middle" dominant-baseline="middle" fill="white" font-size="13" font-weight="700">6</text>
+      </g>
+    
+      <g>
+        <path d="M 382.5132757944966 296.9793634987745 A 193.20000000000002 193.20000000000002 0 0 0 394.7314131516233 266.57335941062956 L 326.46110829124075 245.66581354148383 A 121.8 121.8 0 0 1 318.75836952261744 264.8348161187926 Z" fill="rgb(236, 116, 161)" fill-opacity="0.722" stroke="rgba(255,255,255,0.08)" stroke-width="1.2" />
+        <text x="356.1425217992002" y="268.7248952503986" text-anchor="middle" dominant-baseline="middle" fill="white" font-size="13" font-weight="700">27</text>
+      </g>
+    
+      <g>
+        <path d="M 365.3322455868929 324.88312966198816 A 193.20000000000002 193.20000000000002 0 0 0 382.5132757944966 296.9793634987745 L 318.75836952261744 264.8348161187926 A 121.8 121.8 0 0 1 307.9268504786934 282.4263208738621 Z" fill="rgb(95, 125, 152)" fill-opacity="0.722" stroke="rgba(255,255,255,0.08)" stroke-width="1.2" />
+        <text x="344.11583919299653" y="292.578397160264" text-anchor="middle" dominant-baseline="middle" fill="white" font-size="13" font-weight="700">13</text>
+      </g>
+    
+      <g>
+        <path d="M 343.6825894864619 349.4819173520142 A 193.20000000000002 193.20000000000002 0 0 0 365.3322455868929 324.88312966198816 L 307.9268504786934 282.4263208738621 A 121.8 121.8 0 0 1 294.27815424146513 297.9342522436611 Z" fill="rgb(220, 136, 178)" fill-opacity="0.8126666666666666" stroke="rgba(255,255,255,0.08)" stroke-width="1.2" />
+        <text x="328.2308880773041" y="314.0562689339378" text-anchor="middle" dominant-baseline="middle" fill="white" font-size="13" font-weight="700">36</text>
+      </g>
+    
+      <g>
+        <path d="M 318.1871286817834 370.0680642339104 A 193.20000000000002 193.20000000000002 0 0 0 343.6825894864619 349.4819173520142 L 294.27815424146513 297.9342522436611 A 121.8 121.8 0 0 1 278.2049289515591 310.9124752779 Z" fill="rgb(97, 134, 161)" fill-opacity="0.7673333333333333" stroke="rgba(255,255,255,0.08)" stroke-width="1.2" />
+        <text x="308.94464957406365" y="332.54063130515425" text-anchor="middle" dominant-baseline="middle" fill="white" font-size="13" font-weight="700">11</text>
+      </g>
+    
+      <g>
+        <path d="M 289.57932116073937 386.04934434298787 A 193.20000000000002 193.20000000000002 0 0 0 318.18712868178346 370.06806423391026 L 278.20492895155917 310.91247527789994 A 121.8 121.8 0 0 1 260.1695720361183 320.9876301292749 Z" fill="rgb(232, 121, 166)" fill-opacity="0.7446666666666667" stroke="rgba(255,255,255,0.08)" stroke-width="1.2" />
+        <text x="286.81195365064747" y="347.4997228228871" text-anchor="middle" dominant-baseline="middle" fill="white" font-size="13" font-weight="700">30</text>
+      </g>
+    
+      <g>
+        <path d="M 258.68216145960616 396.966005347552 A 193.20000000000002 193.20000000000002 0 0 0 289.57932116073937 386.04934434298787 L 260.1695720361183 320.9876301292749 A 121.8 121.8 0 0 1 240.69092787670823 327.86987293650014 Z" fill="rgb(95, 123, 150)" fill-opacity="0.7106666666666667" stroke="rgba(255,255,255,0.08)" stroke-width="1.2" />
+        <text x="262.4695176718741" y="358.5031976601208" text-anchor="middle" dominant-baseline="middle" fill="white" font-size="13" font-weight="700">8</text>
+      </g>
+    
+      <g>
+        <path d="M 226.3845046086683 402.5039947864161 A 193.20000000000002 193.20000000000002 0 0 0 258.68216145960616 396.966005347552 L 240.69092787670823 327.86987293650014 A 121.8 121.8 0 0 1 220.32936160111697 331.3612141044797 Z" fill="rgb(230, 123, 168)" fill-opacity="0.756" stroke="rgba(255,255,255,0.08)" stroke-width="1.2" />
+        <text x="236.6176292006912" y="365.2345058797641" text-anchor="middle" dominant-baseline="middle" fill="white" font-size="13" font-weight="700">23</text>
+      </g>
+    
+      <g>
+        <path d="M 193.6154953913316 402.5039947864161 A 193.20000000000002 193.20000000000002 0 0 0 226.38450460866838 402.5039947864161 L 220.32936160111703 331.3612141044797 A 121.8 121.8 0 0 1 199.67063839888297 331.3612141044797 Z" fill="rgb(99, 148, 175)" fill-opacity="0.8353333333333334" stroke="rgba(255,255,255,0.08)" stroke-width="1.2" />
+        <text x="210" y="367.5" text-anchor="middle" dominant-baseline="middle" fill="white" font-size="13" font-weight="700">10</text>
+      </g>
+    
+      <g>
+        <path d="M 161.31783854039375 396.96600534755197 A 193.20000000000002 193.20000000000002 0 0 0 193.6154953913316 402.5039947864161 L 199.67063839888297 331.3612141044797 A 121.8 121.8 0 0 1 179.3090721232917 327.86987293650014 Z" fill="rgb(234, 118, 164)" fill-opacity="0.7333333333333334" stroke="rgba(255,255,255,0.08)" stroke-width="1.2" />
+        <text x="183.38237079930877" y="365.2345058797641" text-anchor="middle" dominant-baseline="middle" fill="white" font-size="13" font-weight="700">5</text>
+      </g>
+    
+      <g>
+        <path d="M 130.42067883926063 386.04934434298787 A 193.20000000000002 193.20000000000002 0 0 0 161.3178385403939 396.966005347552 L 179.3090721232918 327.8698729365002 A 121.8 121.8 0 0 1 159.8304279638817 320.9876301292749 Z" fill="rgb(98, 143, 170)" fill-opacity="0.8126666666666666" stroke="rgba(255,255,255,0.08)" stroke-width="1.2" />
+        <text x="157.53048232812597" y="358.5031976601208" text-anchor="middle" dominant-baseline="middle" fill="white" font-size="13" font-weight="700">24</text>
+      </g>
+    
+      <g>
+        <path d="M 101.81287131821658 370.0680642339103 A 193.20000000000002 193.20000000000002 0 0 0 130.42067883926063 386.04934434298787 L 159.8304279638817 320.9876301292749 A 121.8 121.8 0 0 1 141.7950710484409 310.91247527789994 Z" fill="rgb(236, 116, 161)" fill-opacity="0.722" stroke="rgba(255,255,255,0.08)" stroke-width="1.2" />
+        <text x="133.18804634935253" y="347.4997228228871" text-anchor="middle" dominant-baseline="middle" fill="white" font-size="13" font-weight="700">16</text>
+      </g>
+    
+      <g>
+        <path d="M 76.31741051353802 349.4819173520141 A 193.20000000000002 193.20000000000002 0 0 0 101.81287131821658 370.0680642339103 L 141.7950710484409 310.91247527789994 A 121.8 121.8 0 0 1 125.72184575853485 297.93425224366104 Z" fill="rgb(97, 139, 166)" fill-opacity="0.79" stroke="rgba(255,255,255,0.08)" stroke-width="1.2" />
+        <text x="111.05535042593633" y="332.5406313051542" text-anchor="middle" dominant-baseline="middle" fill="white" font-size="13" font-weight="700">33</text>
+      </g>
+    
+      <g>
+        <path d="M 54.667754413107104 324.8831296619882 A 193.20000000000002 193.20000000000002 0 0 0 76.31741051353808 349.4819173520142 L 125.72184575853488 297.9342522436611 A 121.8 121.8 0 0 1 112.07314952130666 282.4263208738621 Z" fill="rgb(232, 121, 166)" fill-opacity="0.7446666666666667" stroke="rgba(255,255,255,0.08)" stroke-width="1.2" />
+        <text x="91.76911192269596" y="314.0562689339379" text-anchor="middle" dominant-baseline="middle" fill="white" font-size="13" font-weight="700">1</text>
+      </g>
+    
+      <g>
+        <path d="M 37.48672420550332 296.97936349877443 A 193.20000000000002 193.20000000000002 0 0 0 54.667754413107104 324.8831296619882 L 112.07314952130666 282.4263208738621 A 121.8 121.8 0 0 1 101.24163047738254 264.83481611879256 Z" fill="rgb(97, 134, 161)" fill-opacity="0.7673333333333333" stroke="rgba(255,255,255,0.08)" stroke-width="1.2" />
+        <text x="75.88416080700347" y="292.578397160264" text-anchor="middle" dominant-baseline="middle" fill="white" font-size="13" font-weight="700">20</text>
+      </g>
+    
+      <g>
+        <path d="M 25.268586848376685 266.57335941062945 A 193.20000000000002 193.20000000000002 0 0 0 37.48672420550332 296.97936349877443 L 101.24163047738254 264.83481611879256 A 121.8 121.8 0 0 1 93.53889170875922 245.66581354148377 Z" fill="rgb(228, 126, 170)" fill-opacity="0.7673333333333333" stroke="rgba(255,255,255,0.08)" stroke-width="1.2" />
+        <text x="63.85747820079976" y="268.72489525039856" text-anchor="middle" dominant-baseline="middle" fill="white" font-size="13" font-weight="700">14</text>
+      </g>
+    
+      <g>
+        <path d="M 18.36483590798497 234.53984277509696 A 193.20000000000002 193.20000000000002 0 0 0 25.268586848376714 266.5733594106296 L 93.53889170875925 245.66581354148389 A 121.8 121.8 0 0 1 89.18652698546879 225.47077044516982 Z" fill="rgb(97, 136, 164)" fill-opacity="0.7786666666666666" stroke="rgba(255,255,255,0.08)" stroke-width="1.2" />
+        <text x="56.03504986573944" y="243.181985024327" text-anchor="middle" dominant-baseline="middle" fill="white" font-size="13" font-weight="700">31</text>
+      </g>
+    
+      <g>
+        <path d="M 16.97407972925552 201.80035954250414 A 193.20000000000002 193.20000000000002 0 0 0 18.36483590798497 234.53984277509696 L 89.18652698546879 225.47077044516982 A 121.8 121.8 0 0 1 88.30974591626979 204.83066145070913 Z" fill="rgb(242, 108, 155)" fill-opacity="0.688" stroke="rgba(255,255,255,0.08)" stroke-width="1.2" />
+        <text x="52.64191282276266" y="216.6844895033934" text-anchor="middle" dominant-baseline="middle" fill="white" font-size="13" font-weight="700">9</text>
+      </g>
+    
+      <g>
+        <path d="M 21.136327835307014 169.2967650368256 A 193.20000000000002 193.20000000000002 0 0 0 16.97407972925552 201.80035954250414 L 88.30974591626979 204.83066145070913 A 121.8 121.8 0 0 1 90.93377189617183 184.3392649145205 Z" fill="rgb(95, 123, 150)" fill-opacity="0.7106666666666667" stroke="rgba(255,255,255,0.08)" stroke-width="1.2" />
+        <text x="53.77568144672691" y="189.99469338986657" text-anchor="middle" dominant-baseline="middle" fill="white" font-size="13" font-weight="700">22</text>
+      </g>
+    
+      <g>
+        <path d="M 30.73183992631445 137.96412849284422 A 193.20000000000002 193.20000000000002 0 0 0 21.136327835307014 169.2967650368256 L 90.93377189617183 184.3392649145205 A 121.8 121.8 0 0 1 96.9831164752852 164.5860810063583 Z" fill="rgb(236, 116, 161)" fill-opacity="0.722" stroke="rgba(255,255,255,0.08)" stroke-width="1.2" />
+        <text x="59.40373927856797" y="163.8804135239433" text-anchor="middle" dominant-baseline="middle" fill="white" font-size="13" font-weight="700">18</text>
+      </g>
+    
+      <g>
+        <path d="M 45.48457058992423 108.70383281674287 A 193.20000000000002 193.20000000000002 0 0 0 30.731839926314336 137.96412849284448 L 96.98311647528514 164.58608100635848 A 121.8 121.8 0 0 1 106.28375102408268 146.1393728627292 Z" fill="rgb(96, 132, 159)" fill-opacity="0.756" stroke="rgba(255,255,255,0.08)" stroke-width="1.2" />
+        <text x="69.36417734144288" y="139.09291019121656" text-anchor="middle" dominant-baseline="middle" fill="white" font-size="13" font-weight="700">29</text>
+      </g>
+    
+      <g>
+        <path d="M 64.97011062517362 82.35764344103629 A 193.20000000000002 193.20000000000002 0 0 0 45.48457058992423 108.70383281674287 L 106.28375102408268 146.1393728627292 A 121.8 121.8 0 0 1 118.56811322021815 129.5298186910881 Z" fill="rgb(232, 121, 166)" fill-opacity="0.7446666666666667" stroke="rgba(255,255,255,0.08)" stroke-width="1.2" />
+        <text x="83.37045196720682" y="116.34527473207491" text-anchor="middle" dominant-baseline="middle" fill="white" font-size="13" font-weight="700">7</text>
+      </g>
+    
+      <g>
+        <path d="M 88.6278965224819 59.68349226567747 A 193.20000000000002 193.20000000000002 0 0 0 64.97011062517362 82.35764344103629 L 118.56811322021815 129.5298186910881 A 121.8 121.8 0 0 1 133.48280432939077 115.23524512401407 Z" fill="rgb(97, 134, 161)" fill-opacity="0.7673333333333333" stroke="rgba(255,255,255,0.08)" stroke-width="1.2" />
+        <text x="101.01962813603642" y="96.29191520216246" text-anchor="middle" dominant-baseline="middle" fill="white" font-size="13" font-weight="700">28</text>
+      </g>
+    
+      <g>
+        <path d="M 115.77733685520587 41.3336733372584 A 193.20000000000002 193.20000000000002 0 0 0 88.6278965224819 59.68349226567747 L 133.48280432939077 115.23524512401407 A 121.8 121.8 0 0 1 150.59875584349936 103.66688101696725 Z" fill="rgb(236, 116, 161)" fill-opacity="0.722" stroke="rgba(255,255,255,0.08)" stroke-width="1.2" />
+        <text x="121.80397118332864" y="79.50973024409492" text-anchor="middle" dominant-baseline="middle" fill="white" font-size="13" font-weight="700">12</text>
+      </g>
+    
+      <g>
+        <path d="M 145.63739165583462 27.83607753691848 A 193.20000000000002 193.20000000000002 0 0 0 115.77733685520587 41.3336733372584 L 150.59875584349936 103.66688101696725 A 121.8 121.8 0 0 1 169.4235730004175 95.15752714283992 Z" fill="rgb(97, 136, 164)" fill-opacity="0.7786666666666666" stroke="rgba(255,255,255,0.08)" stroke-width="1.2" />
+        <text x="145.12555340157112" y="66.48151276386864" text-anchor="middle" dominant-baseline="middle" fill="white" font-size="13" font-weight="700">35</text>
+      </g>
+    
+      <g>
+        <path d="M 177.34904151381863 19.579006120822726 A 193.20000000000002 193.20000000000002 0 0 0 145.6373916558343 27.836077536918566 L 169.42357300041726 95.15752714283998 A 121.8 121.8 0 0 1 189.41570008479871 89.95198211964913 Z" fill="rgb(232, 121, 166)" fill-opacity="0.7446666666666667" stroke="rgba(255,255,255,0.08)" stroke-width="1.2" />
+        <text x="170.31345533184268" y="57.58206085797397" text-anchor="middle" dominant-baseline="middle" fill="white" font-size="13" font-weight="700">3</text>
+      </g>
+    
+      <g>
+        <path d="M 209.99999999999997 16.799999999999983 A 193.20000000000002 193.20000000000002 0 0 0 177.34904151381863 19.579006120822726 L 189.41570008479871 89.95198211964913 A 121.8 121.8 0 0 1 209.99999999999997 88.2 Z" fill="rgb(96, 129, 157)" fill-opacity="0.7446666666666667" stroke="rgba(255,255,255,0.08)" stroke-width="1.2" />
+        <text x="196.64306689510724" y="53.067395554552064" text-anchor="middle" dominant-baseline="middle" fill="white" font-size="13" font-weight="700">26</text>
+      </g>
+    
+      <circle cx="210" cy="210" r="116.8" fill="url(#wheelCenterGlow)" />
+      <circle cx="210" cy="210" r="113.8" fill="rgba(7,12,22,0.96)" stroke="rgba(255,255,255,0.08)" stroke-width="1.2" />
+      <text x="210" y="196" text-anchor="middle" fill="white" font-size="16" font-weight="700">Wheel Load</text>
+      <text x="210" y="220" text-anchor="middle" fill="rgba(210,223,255,0.88)" font-size="13">520 spins</text>
+      <text x="210" y="242" text-anchor="middle" fill="rgba(116,243,255,0.92)" font-size="12">Max pocket: 30</text>
+    </svg>
+  </div>
+      </div>
+    </section>
+
+    <section class="grid two">
+      <article class="panel">
+        <h2>Key findings</h2>
+        
+        <article class="anomaly critical">
+          <div>
+            <strong>Distribution skew</strong>
+            <p>Pocket frequencies deviate from a uniform expectation (p=4.85e-6).</p>
+          </div>
+          <div class="anomaly-side">
+            <span class="score">100</span>
+            <span class="metric">χ² 94.77</span>
+          </div>
+        </article>
+      
+        <article class="anomaly elevated">
+          <div>
+            <strong>Extended color run</strong>
+            <p>A undefined run stretched to 520 spins.</p>
+          </div>
+          <div class="anomaly-side">
+            <span class="score">100</span>
+            <span class="metric">undefined × 520</span>
+          </div>
+        </article>
+      
+        <article class="anomaly elevated">
+          <div>
+            <strong>Same-pocket replay</strong>
+            <p>The same pocket repeated in direct succession, which is worth marking in a forensic session log.</p>
+          </div>
+          <div class="anomaly-side">
+            <span class="score">72</span>
+            <span class="metric">19 × 3</span>
+          </div>
+        </article>
+      
+        <article class="anomaly elevated">
+          <div>
+            <strong>Tight sector concentration</strong>
+            <p>The hottest 5-pocket wheel arc is running 79% above expectation.</p>
+          </div>
+          <div class="anomaly-side">
+            <span class="score">65</span>
+            <span class="metric">32 · 15 · 19 · 4 · 21</span>
+          </div>
+        </article>
+      
+        <article class="anomaly high">
+          <div>
+            <strong>Wide arc pressure</strong>
+            <p>A wider contiguous arc is still elevated, which suggests sustained wheel-side pressure.</p>
+          </div>
+          <div class="anomaly-side">
+            <span class="score">49</span>
+            <span class="metric">32 · 15 · 19 · 4 · 21 · 2 · 25</span>
+          </div>
+        </article>
+      
+      </article>
+      <article class="panel">
+        <h2>Breakdowns</h2>
+        <h3>Color split</h3>
+        
+        <div class="mini-bar-row">
+          <div class="mini-bar-label">Red</div>
+          <div class="mini-bar-track"><div class="mini-bar-fill" style="width:0%"></div></div>
+          <div class="mini-bar-value">0</div>
+        </div>
+      
+        <div class="mini-bar-row">
+          <div class="mini-bar-label">Black</div>
+          <div class="mini-bar-track"><div class="mini-bar-fill" style="width:0%"></div></div>
+          <div class="mini-bar-value">0</div>
+        </div>
+      
+        <div class="mini-bar-row">
+          <div class="mini-bar-label">Green</div>
+          <div class="mini-bar-track"><div class="mini-bar-fill" style="width:0%"></div></div>
+          <div class="mini-bar-value">0</div>
+        </div>
+      
+        <h3>Parity split</h3>
+        
+        <div class="mini-bar-row">
+          <div class="mini-bar-label">Odd</div>
+          <div class="mini-bar-track"><div class="mini-bar-fill" style="width:0%"></div></div>
+          <div class="mini-bar-value">0</div>
+        </div>
+      
+        <div class="mini-bar-row">
+          <div class="mini-bar-label">Even</div>
+          <div class="mini-bar-track"><div class="mini-bar-fill" style="width:0%"></div></div>
+          <div class="mini-bar-value">0</div>
+        </div>
+      
+        <div class="mini-bar-row">
+          <div class="mini-bar-label">Zero</div>
+          <div class="mini-bar-track"><div class="mini-bar-fill" style="width:0%"></div></div>
+          <div class="mini-bar-value">0</div>
+        </div>
+      
+        <h3>Dozens</h3>
+        
+        <div class="mini-bar-row">
+          <div class="mini-bar-label">1st 12</div>
+          <div class="mini-bar-track"><div class="mini-bar-fill" style="width:0%"></div></div>
+          <div class="mini-bar-value">0</div>
+        </div>
+      
+        <div class="mini-bar-row">
+          <div class="mini-bar-label">2nd 12</div>
+          <div class="mini-bar-track"><div class="mini-bar-fill" style="width:0%"></div></div>
+          <div class="mini-bar-value">0</div>
+        </div>
+      
+        <div class="mini-bar-row">
+          <div class="mini-bar-label">3rd 12</div>
+          <div class="mini-bar-track"><div class="mini-bar-fill" style="width:0%"></div></div>
+          <div class="mini-bar-value">0</div>
+        </div>
+      
+        <div class="mini-bar-row">
+          <div class="mini-bar-label">0</div>
+          <div class="mini-bar-track"><div class="mini-bar-fill" style="width:0%"></div></div>
+          <div class="mini-bar-value">0</div>
+        </div>
+      
+      </article>
+    </section>
+
+    <section class="grid two">
+      <article class="panel">
+        <h2>Hot numbers</h2>
+        
+    <table>
+      <thead>
+        <tr><th>Number</th><th>Hits</th><th>Share</th><th>Z-score</th></tr>
+      </thead>
+      <tbody>
+        
+              <tr>
+                <td>19</td>
+                <td>30</td>
+                <td>5.8%</td>
+                <td>4.31</td>
+              </tr>
+            
+              <tr>
+                <td>32</td>
+                <td>26</td>
+                <td>5.0%</td>
+                <td>3.23</td>
+              </tr>
+            
+              <tr>
+                <td>15</td>
+                <td>25</td>
+                <td>4.8%</td>
+                <td>2.96</td>
+              </tr>
+            
+              <tr>
+                <td>25</td>
+                <td>24</td>
+                <td>4.6%</td>
+                <td>2.69</td>
+              </tr>
+            
+              <tr>
+                <td>21</td>
+                <td>23</td>
+                <td>4.4%</td>
+                <td>2.42</td>
+              </tr>
+            
+              <tr>
+                <td>2</td>
+                <td>22</td>
+                <td>4.2%</td>
+                <td>2.15</td>
+              </tr>
+            
+      </tbody>
+    </table>
+  
+      </article>
+      <article class="panel">
+        <h2>Cold numbers</h2>
+        
+    <table>
+      <thead>
+        <tr><th>Number</th><th>Hits</th><th>Share</th><th>Z-score</th></tr>
+      </thead>
+      <tbody>
+        
+              <tr>
+                <td>9</td>
+                <td>6</td>
+                <td>1.2%</td>
+                <td>-2.18</td>
+              </tr>
+            
+              <tr>
+                <td>17</td>
+                <td>7</td>
+                <td>1.3%</td>
+                <td>-1.91</td>
+              </tr>
+            
+              <tr>
+                <td>8</td>
+                <td>8</td>
+                <td>1.5%</td>
+                <td>-1.64</td>
+              </tr>
+            
+              <tr>
+                <td>22</td>
+                <td>8</td>
+                <td>1.5%</td>
+                <td>-1.64</td>
+              </tr>
+            
+              <tr>
+                <td>0</td>
+                <td>9</td>
+                <td>1.7%</td>
+                <td>-1.37</td>
+              </tr>
+            
+              <tr>
+                <td>6</td>
+                <td>9</td>
+                <td>1.7%</td>
+                <td>-1.37</td>
+              </tr>
+            
+      </tbody>
+    </table>
+  
+      </article>
+    </section>
+
+    <section class="panel">
+      <h2>Session timeline</h2>
+      <p class="muted">Recent output path used for quick phase-shift inspection.</p>
+      
+    <svg viewBox="0 0 920 220" class="timeline-svg" role="img" aria-label="Spin timeline">
+      
+        <g>
+          <line x1="24" y1="196" x2="896" y2="196" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+          <text x="8" y="200" fill="rgba(200,214,243,0.75)" font-size="11">0</text>
+        </g>
+      
+        <g>
+          <line x1="24" y1="153" x2="896" y2="153" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+          <text x="8" y="157" fill="rgba(200,214,243,0.75)" font-size="11">9</text>
+        </g>
+      
+        <g>
+          <line x1="24" y1="110" x2="896" y2="110" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+          <text x="8" y="114" fill="rgba(200,214,243,0.75)" font-size="11">18</text>
+        </g>
+      
+        <g>
+          <line x1="24" y1="67" x2="896" y2="67" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+          <text x="8" y="71" fill="rgba(200,214,243,0.75)" font-size="11">27</text>
+        </g>
+      
+        <g>
+          <line x1="24" y1="24" x2="896" y2="24" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+          <text x="8" y="28" fill="rgba(200,214,243,0.75)" font-size="11">36</text>
+        </g>
+      
+      <polyline points="24,191.22222222222223 32.80808080808081,133.88888888888889 41.61616161616162,162.55555555555554 50.42424242424242,95.66666666666666 59.23232323232323,33.55555555555557 68.04040404040404,167.33333333333334 76.84848484848484,105.22222222222221 85.65656565656565,148.22222222222223 94.46464646464646,138.66666666666669 103.27272727272727,176.88888888888889 112.08080808080808,71.77777777777779 120.88888888888889,33.55555555555557 129.6969696969697,43.111111111111114 138.50505050505052,110 147.3131313131313,105.22222222222221 156.12121212121212,43.111111111111114 164.92929292929293,148.22222222222223 173.73737373737373,181.66666666666666 182.54545454545453,133.88888888888889 191.35353535353536,71.77777777777779 200.16161616161617,105.22222222222221 208.96969696969697,167.33333333333334 217.77777777777777,133.88888888888889 226.58585858585857,62.22222222222223 235.39393939393938,86.11111111111111 244.2020202020202,105.22222222222221 253.010101010101,124.33333333333333 261.8181818181818,86.11111111111111 270.6262626262626,114.77777777777779 279.4343434343434,181.66666666666666 288.24242424242425,33.55555555555557 297.050505050505,95.66666666666666 305.85858585858585,129.11111111111111 314.6666666666667,76.55555555555556 323.47474747474746,162.55555555555554 332.2828282828283,105.22222222222221 341.09090909090907,176.88888888888889 349.8989898989899,90.88888888888889 358.7070707070707,148.22222222222223 367.5151515151515,143.44444444444446 376.32323232323233,43.111111111111114 385.1313131313131,133.88888888888889 393.93939393939394,172.11111111111111 402.74747474747477,43.111111111111114 411.55555555555554,196 420.3636363636364,124.33333333333333 429.17171717171715,124.33333333333333 437.979797979798,38.33333333333334 446.78787878787875,172.11111111111111 455.5959595959596,172.11111111111111 464.4040404040404,52.66666666666666 473.2121212121212,76.55555555555556 482.020202020202,110 490.8282828282828,38.33333333333334 499.6363636363636,105.22222222222221 508.44444444444446,186.44444444444446 517.2525252525252,90.88888888888889 526.060606060606,100.44444444444444 534.8686868686868,47.888888888888886 543.6767676767677,86.11111111111111 552.4848484848485,181.66666666666666 561.2929292929293,24 570.10101010101,176.88888888888889 578.9090909090909,105.22222222222221 587.7171717171717,124.33333333333333 596.5252525252525,33.55555555555557 605.3333333333334,157.77777777777777 614.1414141414141,57.44444444444443 622.9494949494949,105.22222222222221 631.7575757575758,129.11111111111111 640.5656565656566,191.22222222222223 649.3737373737374,95.66666666666666 658.1818181818181,167.33333333333334 666.989898989899,105.22222222222221 675.7979797979798,153 684.6060606060606,129.11111111111111 693.4141414141415,100.44444444444444 702.2222222222222,133.88888888888889 711.030303030303,167.33333333333334 719.8383838383838,186.44444444444446 728.6464646464647,105.22222222222221 737.4545454545455,67 746.2626262626262,105.22222222222221 755.070707070707,38.33333333333334 763.8787878787879,124.33333333333333 772.6868686868687,162.55555555555554 781.4949494949495,172.11111111111111 790.3030303030303,119.55555555555556 799.1111111111111,86.11111111111111 807.9191919191919,28.77777777777777 816.7272727272727,172.11111111111111 825.5353535353536,153 834.3434343434343,110 843.1515151515151,43.111111111111114 851.959595959596,43.111111111111114 860.7676767676768,100.44444444444444 869.5757575757575,71.77777777777779 878.3838383838383,52.66666666666666 887.1919191919192,57.44444444444443 896,62.22222222222223" fill="none" stroke="rgba(116,243,255,0.88)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="24" cy="191.22222222222223" r="3" fill="#4ad69a" /><circle cx="32.80808080808081" cy="133.88888888888889" r="3" fill="#4ad69a" /><circle cx="41.61616161616162" cy="162.55555555555554" r="3" fill="#4ad69a" /><circle cx="50.42424242424242" cy="95.66666666666666" r="3" fill="#4ad69a" /><circle cx="59.23232323232323" cy="33.55555555555557" r="3" fill="#4ad69a" /><circle cx="68.04040404040404" cy="167.33333333333334" r="3" fill="#4ad69a" /><circle cx="76.84848484848484" cy="105.22222222222221" r="3" fill="#4ad69a" /><circle cx="85.65656565656565" cy="148.22222222222223" r="3" fill="#4ad69a" /><circle cx="94.46464646464646" cy="138.66666666666669" r="3" fill="#4ad69a" /><circle cx="103.27272727272727" cy="176.88888888888889" r="3" fill="#4ad69a" /><circle cx="112.08080808080808" cy="71.77777777777779" r="3" fill="#4ad69a" /><circle cx="120.88888888888889" cy="33.55555555555557" r="3" fill="#4ad69a" /><circle cx="129.6969696969697" cy="43.111111111111114" r="3" fill="#4ad69a" /><circle cx="138.50505050505052" cy="110" r="3" fill="#4ad69a" /><circle cx="147.3131313131313" cy="105.22222222222221" r="3" fill="#4ad69a" /><circle cx="156.12121212121212" cy="43.111111111111114" r="3" fill="#4ad69a" /><circle cx="164.92929292929293" cy="148.22222222222223" r="3" fill="#4ad69a" /><circle cx="173.73737373737373" cy="181.66666666666666" r="3" fill="#4ad69a" /><circle cx="182.54545454545453" cy="133.88888888888889" r="3" fill="#4ad69a" /><circle cx="191.35353535353536" cy="71.77777777777779" r="3" fill="#4ad69a" /><circle cx="200.16161616161617" cy="105.22222222222221" r="3" fill="#4ad69a" /><circle cx="208.96969696969697" cy="167.33333333333334" r="3" fill="#4ad69a" /><circle cx="217.77777777777777" cy="133.88888888888889" r="3" fill="#4ad69a" /><circle cx="226.58585858585857" cy="62.22222222222223" r="3" fill="#4ad69a" /><circle cx="235.39393939393938" cy="86.11111111111111" r="3" fill="#4ad69a" /><circle cx="244.2020202020202" cy="105.22222222222221" r="3" fill="#4ad69a" /><circle cx="253.010101010101" cy="124.33333333333333" r="3" fill="#4ad69a" /><circle cx="261.8181818181818" cy="86.11111111111111" r="3" fill="#4ad69a" /><circle cx="270.6262626262626" cy="114.77777777777779" r="3" fill="#4ad69a" /><circle cx="279.4343434343434" cy="181.66666666666666" r="3" fill="#4ad69a" /><circle cx="288.24242424242425" cy="33.55555555555557" r="3" fill="#4ad69a" /><circle cx="297.050505050505" cy="95.66666666666666" r="3" fill="#4ad69a" /><circle cx="305.85858585858585" cy="129.11111111111111" r="3" fill="#4ad69a" /><circle cx="314.6666666666667" cy="76.55555555555556" r="3" fill="#4ad69a" /><circle cx="323.47474747474746" cy="162.55555555555554" r="3" fill="#4ad69a" /><circle cx="332.2828282828283" cy="105.22222222222221" r="3" fill="#4ad69a" /><circle cx="341.09090909090907" cy="176.88888888888889" r="3" fill="#4ad69a" /><circle cx="349.8989898989899" cy="90.88888888888889" r="3" fill="#4ad69a" /><circle cx="358.7070707070707" cy="148.22222222222223" r="3" fill="#4ad69a" /><circle cx="367.5151515151515" cy="143.44444444444446" r="3" fill="#4ad69a" /><circle cx="376.32323232323233" cy="43.111111111111114" r="3" fill="#4ad69a" /><circle cx="385.1313131313131" cy="133.88888888888889" r="3" fill="#4ad69a" /><circle cx="393.93939393939394" cy="172.11111111111111" r="3" fill="#4ad69a" /><circle cx="402.74747474747477" cy="43.111111111111114" r="3" fill="#4ad69a" /><circle cx="411.55555555555554" cy="196" r="3" fill="#4ad69a" /><circle cx="420.3636363636364" cy="124.33333333333333" r="3" fill="#4ad69a" /><circle cx="429.17171717171715" cy="124.33333333333333" r="3" fill="#4ad69a" /><circle cx="437.979797979798" cy="38.33333333333334" r="3" fill="#4ad69a" /><circle cx="446.78787878787875" cy="172.11111111111111" r="3" fill="#4ad69a" /><circle cx="455.5959595959596" cy="172.11111111111111" r="3" fill="#4ad69a" /><circle cx="464.4040404040404" cy="52.66666666666666" r="3" fill="#4ad69a" /><circle cx="473.2121212121212" cy="76.55555555555556" r="3" fill="#4ad69a" /><circle cx="482.020202020202" cy="110" r="3" fill="#4ad69a" /><circle cx="490.8282828282828" cy="38.33333333333334" r="3" fill="#4ad69a" /><circle cx="499.6363636363636" cy="105.22222222222221" r="3" fill="#4ad69a" /><circle cx="508.44444444444446" cy="186.44444444444446" r="3" fill="#4ad69a" /><circle cx="517.2525252525252" cy="90.88888888888889" r="3" fill="#4ad69a" /><circle cx="526.060606060606" cy="100.44444444444444" r="3" fill="#4ad69a" /><circle cx="534.8686868686868" cy="47.888888888888886" r="3" fill="#4ad69a" /><circle cx="543.6767676767677" cy="86.11111111111111" r="3" fill="#4ad69a" /><circle cx="552.4848484848485" cy="181.66666666666666" r="3" fill="#4ad69a" /><circle cx="561.2929292929293" cy="24" r="3" fill="#4ad69a" /><circle cx="570.10101010101" cy="176.88888888888889" r="3" fill="#4ad69a" /><circle cx="578.9090909090909" cy="105.22222222222221" r="3" fill="#4ad69a" /><circle cx="587.7171717171717" cy="124.33333333333333" r="3" fill="#4ad69a" /><circle cx="596.5252525252525" cy="33.55555555555557" r="3" fill="#4ad69a" /><circle cx="605.3333333333334" cy="157.77777777777777" r="3" fill="#4ad69a" /><circle cx="614.1414141414141" cy="57.44444444444443" r="3" fill="#4ad69a" /><circle cx="622.9494949494949" cy="105.22222222222221" r="3" fill="#4ad69a" /><circle cx="631.7575757575758" cy="129.11111111111111" r="3" fill="#4ad69a" /><circle cx="640.5656565656566" cy="191.22222222222223" r="3" fill="#4ad69a" /><circle cx="649.3737373737374" cy="95.66666666666666" r="3" fill="#4ad69a" /><circle cx="658.1818181818181" cy="167.33333333333334" r="3" fill="#4ad69a" /><circle cx="666.989898989899" cy="105.22222222222221" r="3" fill="#4ad69a" /><circle cx="675.7979797979798" cy="153" r="3" fill="#4ad69a" /><circle cx="684.6060606060606" cy="129.11111111111111" r="3" fill="#4ad69a" /><circle cx="693.4141414141415" cy="100.44444444444444" r="3" fill="#4ad69a" /><circle cx="702.2222222222222" cy="133.88888888888889" r="3" fill="#4ad69a" /><circle cx="711.030303030303" cy="167.33333333333334" r="3" fill="#4ad69a" /><circle cx="719.8383838383838" cy="186.44444444444446" r="3" fill="#4ad69a" /><circle cx="728.6464646464647" cy="105.22222222222221" r="3" fill="#4ad69a" /><circle cx="737.4545454545455" cy="67" r="3" fill="#4ad69a" /><circle cx="746.2626262626262" cy="105.22222222222221" r="3" fill="#4ad69a" /><circle cx="755.070707070707" cy="38.33333333333334" r="3" fill="#4ad69a" /><circle cx="763.8787878787879" cy="124.33333333333333" r="3" fill="#4ad69a" /><circle cx="772.6868686868687" cy="162.55555555555554" r="3" fill="#4ad69a" /><circle cx="781.4949494949495" cy="172.11111111111111" r="3" fill="#4ad69a" /><circle cx="790.3030303030303" cy="119.55555555555556" r="3" fill="#4ad69a" /><circle cx="799.1111111111111" cy="86.11111111111111" r="3" fill="#4ad69a" /><circle cx="807.9191919191919" cy="28.77777777777777" r="3" fill="#4ad69a" /><circle cx="816.7272727272727" cy="172.11111111111111" r="3" fill="#4ad69a" /><circle cx="825.5353535353536" cy="153" r="3" fill="#4ad69a" /><circle cx="834.3434343434343" cy="110" r="3" fill="#4ad69a" /><circle cx="843.1515151515151" cy="43.111111111111114" r="3" fill="#4ad69a" /><circle cx="851.959595959596" cy="43.111111111111114" r="3" fill="#4ad69a" /><circle cx="860.7676767676768" cy="100.44444444444444" r="3" fill="#4ad69a" /><circle cx="869.5757575757575" cy="71.77777777777779" r="3" fill="#4ad69a" /><circle cx="878.3838383838383" cy="52.66666666666666" r="3" fill="#4ad69a" /><circle cx="887.1919191919192" cy="57.44444444444443" r="3" fill="#4ad69a" /><circle cx="896" cy="62.22222222222223" r="3" fill="#4ad69a" />
+    </svg>
+  
+    </section>
+
+    <section class="grid two">
+      <article class="panel">
+        <h2>Wheel sectors</h2>
+        <table>
+          <thead><tr><th>Arc</th><th>Hits</th><th>Expected</th><th>Ratio</th></tr></thead>
+          <tbody>
+            
+                  <tr>
+                    <td>32 · 15 · 19 · 4 · 21</td>
+                    <td>126</td>
+                    <td>70.27</td>
+                    <td>1.79×</td>
+                  </tr>
+                
+                  <tr>
+                    <td>15 · 19 · 4 · 21 · 2</td>
+                    <td>122</td>
+                    <td>70.27</td>
+                    <td>1.74×</td>
+                  </tr>
+                
+                  <tr>
+                    <td>19 · 4 · 21 · 2 · 25</td>
+                    <td>121</td>
+                    <td>70.27</td>
+                    <td>1.72×</td>
+                  </tr>
+                
+                  <tr>
+                    <td>0 · 32 · 15 · 19 · 4</td>
+                    <td>112</td>
+                    <td>70.27</td>
+                    <td>1.59×</td>
+                  </tr>
+                
+                  <tr>
+                    <td>26 · 0 · 32 · 15 · 19</td>
+                    <td>101</td>
+                    <td>70.27</td>
+                    <td>1.44×</td>
+                  </tr>
+                
+          </tbody>
+        </table>
+      </article>
+      <article class="panel">
+        <h2>Signal summary</h2>
+        <table>
+          <tbody>
+            <tr><th>Fingerprint</th><td>RFL-77-115-098</td></tr>
+            <tr><th>Coverage</th><td>100.0%</td></tr>
+            <tr><th>Dominant 5-pocket share</th><td>24.2%</td></tr>
+            <tr><th>Average wheel distance</th><td>9.05</td></tr>
+            <tr><th>Same-pocket lift</th><td>1.50×</td></tr>
+            <tr><th>Chi-square</th><td>94.77</td></tr>
+            <tr><th>p-value</th><td>4.85e-6</td></tr>
+            <tr><th>Omitted pockets</th><td>None</td></tr>
+          </tbody>
+        </table>
+      </article>
+    </section>
+
+    <section class="panel">
+      <h2>Analyst notes</h2>
+      <ul>
+        <li>Sector Pressure Benchmark spans 520 spins across 37 unique pockets.</li><li>Primary 5-pocket arc: 32 · 15 · 19 · 4 · 21 (126 hits, 24.2% of the session).</li><li>Wide arc support: 32 · 15 · 19 · 4 · 21 · 2 · 25 (172 hits).</li><li>Lead pocket: 19 with 30 hits.</li><li>Normalized entropy: 0.977.</li><li>Locality lift: 1.15× versus random wheel expectation.</li><li>Half split: 19 · 4 · 21 · 2 · 25 in H1, 32 · 15 · 19 · 4 · 21 in H2.</li>
+      </ul>
+    </section>
+
+    <div class="footer-note">Generated by Roulette Forensics Lab · Created by Viorel Brisc · LiMiT · <a href="https://github.com/limitwebdesign/roulette-forensics-lab">github.com/limitwebdesign/roulette-forensics-lab</a> · Version 1.2.0</div>
+  </main>
+</body>
+</html>
