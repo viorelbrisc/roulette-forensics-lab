@@ -4,12 +4,12 @@ Roulette Forensics Lab is a **modern roulette intelligence workstation** built f
 
 **Created by [Viorel Brisc](https://www.limit.ro/viorel-brisc.html) · [LiMiT](https://www.limit.ro/)**
 
-- Personal GitHub: <https://github.com/limitwebdesign>
-- Project repository target: <https://github.com/limitwebdesign/roulette-forensics-lab>
+- Personal GitHub: <https://github.com/viorelbrisc>
+- Project repository target: <https://github.com/viorelbrisc/roulette-forensics-lab>
 - Organization: <https://github.com/LiMiT-Technologies>
 - Website: <https://www.limit.ro/>
 - Author page: <https://www.limit.ro/viorel-brisc.html>
-- GitHub Pages target: <https://limitwebdesign.github.io/roulette-forensics-lab/>
+- GitHub Pages target: <https://viorelbrisc.github.io/roulette-forensics-lab/>
 
 ![Roulette Forensics Lab Logo](./assets/logo.svg)
 
@@ -174,7 +174,7 @@ A GitHub Pages workflow is already included in `.github/workflows/deploy-pages.y
 Recommended deployment target:
 - repository owner: `limitwebdesign`
 - repository name: `roulette-forensics-lab`
-- Pages URL: `https://limitwebdesign.github.io/roulette-forensics-lab/`
+- Pages URL: `https://viorelbrisc.github.io/roulette-forensics-lab/`
 
 Once the repository exists:
 1. push the contents of this project to `main`,
