@@ -172,7 +172,7 @@ number,timestamp,dealerId,tableId
 A GitHub Pages workflow is already included in `.github/workflows/deploy-pages.yml`.
 
 Recommended deployment target:
-- repository owner: `limitwebdesign`
+- repository owner: `viorelbrisc`
 - repository name: `roulette-forensics-lab`
 - Pages URL: `https://viorelbrisc.github.io/roulette-forensics-lab/`
 
@@ -211,4 +211,4 @@ This repository is publicly marked as:
 - **Created by Viorel Brisc**
 - **Brand / ecosystem: LiMiT**
 - **Primary website: limit.ro**
-- **Primary GitHub identity: limitwebdesign**
+- **Primary GitHub identity: viorelbrisc**
